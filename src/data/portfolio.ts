@@ -141,11 +141,19 @@ export const projects: Project[] = [
     year: '2025',
     description:
       'Website dashboard untuk rumah sakit dengan 3 role yang berbeda setiap dashboardnya dan dengan fitur manajemen pasien, jadwal dokter, dan laporan kesehatan. Menggunakan React, Vite.',
-      
     tags: ['React', 'Vite', 'Postgre'],
     demo: 'https://example.com',
     repo: 'https://github.com/fakhrinur/project-rs',
     googleDrive: 'https://drive.google.com/drive/folders/16ioVEaaq6PukV9oap0G7KP3vYL0GpgIu?usp=drive_link',
+  },
+  {
+    title: 'E-Commerce / Web Jual Beli & Topup Game',
+    year: '2026',
+    description:
+      'Platform e-commerce dan topup game dengan fitur wallet atomik, integrasi webhook Midtrans (fail-closed, constant-time signature), manajemen order publik aman, serta panel admin dan buyer.',
+    tags: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express', 'Prisma', 'PostgreSQL'],
+    demo: 'https://github.com/fakhrinur',
+    repo: 'https://github.com/fakhrinur',
   },
 ]
 
