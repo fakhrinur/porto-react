@@ -154,6 +154,7 @@ export const projects: Project[] = [
     tags: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express', 'Prisma', 'PostgreSQL'],
     demo: 'https://github.com/fakhrinur',
     repo: 'https://github.com/fakhrinur',
+    googleDrive: 'https://drive.google.com/drive/folders/16duZbNVfFdLgnmTHBTb9CN_iK-sxW862?usp=sharing',
   },
 ]
 
