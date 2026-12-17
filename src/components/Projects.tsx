@@ -29,7 +29,7 @@ export default function Projects() {
                     target="_blank"
                     rel="noreferrer"
                     aria-label={`Google Drive ${project.title}`}
-                    className="grid h-9 w-9 place-items-center rounded-lg text-zinc-400 transition-colors hover:bg-white/5 hover:text-white"
+                    className="interactive-click grid h-9 w-9 place-items-center rounded-lg text-zinc-400 transition-colors hover:bg-white/5 hover:text-white"
                   >
                     <GoogleDriveIcon className="h-4 w-4" />
                   </a>
@@ -39,7 +39,7 @@ export default function Projects() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label={`Repositori ${project.title}`}
-                  className="grid h-9 w-9 place-items-center rounded-lg text-zinc-400 transition-colors hover:bg-white/5 hover:text-white"
+                  className="interactive-click grid h-9 w-9 place-items-center rounded-lg text-zinc-400 transition-colors hover:bg-white/5 hover:text-white"
                 >
                   <GitHubIcon className="h-4 w-4" />
                 </a>
@@ -48,7 +48,7 @@ export default function Projects() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label={`Demo ${project.title}`}
-                  className="grid h-9 w-9 place-items-center rounded-lg text-zinc-400 transition-colors hover:bg-white/5 hover:text-white"
+                  className="interactive-click grid h-9 w-9 place-items-center rounded-lg text-zinc-400 transition-colors hover:bg-white/5 hover:text-white"
                 >
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
@@ -79,7 +79,7 @@ export default function Projects() {
                   href={project.googleDrive}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:underline"
+                  className="interactive-click inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:underline"
                 >
                   <GoogleDriveIcon className="h-4 w-4" />
                   Google Drive
@@ -91,7 +91,7 @@ export default function Projects() {
                   href={project.repo}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm font-medium text-zinc-400 hover:text-white"
+                  className="interactive-click inline-flex items-center gap-1.5 text-sm font-medium text-zinc-400 hover:text-white"
                 >
                   <GitHubIcon className="h-4 w-4" />
                   GitHub Repo
@@ -108,7 +108,7 @@ export default function Projects() {
           href="https://github.com/fakhrinur"
           target="_blank"
           rel="noreferrer"
-          className="inline-flex items-center gap-2 text-sm font-medium text-zinc-400 transition-colors hover:text-white"
+          className="interactive-click inline-flex items-center gap-2 text-sm font-medium text-zinc-400 transition-colors hover:text-white"
         >
           <GitHubIcon className="h-4 w-4" />
           Lihat lebih banyak di GitHub

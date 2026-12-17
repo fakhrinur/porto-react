@@ -45,7 +45,7 @@ export default function Certificates() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label={`Buka ${cert.title}`}
-                  className="grid h-9 w-9 place-items-center rounded-lg text-zinc-400 transition-colors hover:bg-white/5 hover:text-white"
+                  className="interactive-click grid h-9 w-9 place-items-center rounded-lg text-zinc-400 transition-colors hover:bg-white/5 hover:text-white"
                 >
                   <GoogleDriveIcon className="h-4 w-4" />
                 </a>
@@ -64,7 +64,7 @@ export default function Certificates() {
                 href={cert.link}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:underline"
+                className="interactive-click inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:underline"
               >
                 <GoogleDriveIcon className="h-4 w-4" />
                 Buka Google Drive

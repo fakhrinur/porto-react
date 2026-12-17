@@ -40,7 +40,7 @@ export default function Navbar() {
           className="flex items-center gap-2.5"
           onClick={() => setOpen(false)}
         >
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-accent to-accent-2 text-sm font-extrabold text-ink-950">
+          <span className="interactive-click grid h-9 w-9 place-items-center rounded-xl bg-accent text-sm font-extrabold text-ink-950">
             {profile.initials}
           </span>
           <span className="text-sm font-semibold text-white">
@@ -53,7 +53,7 @@ export default function Navbar() {
             <a
               key={link.id}
               href={`#${link.id}`}
-              className={`rounded-full px-3.5 py-2 text-sm transition-colors ${
+              className={`interactive-click rounded-full px-3.5 py-2 text-sm transition-colors ${
                 active === link.id
                   ? 'bg-white/5 text-white'
                   : 'text-zinc-400 hover:text-white'
@@ -67,7 +67,7 @@ export default function Navbar() {
         <div className="flex items-center gap-2">
           <a
             href="#kontak"
-            className="hidden rounded-full bg-white px-4 py-2 text-sm font-semibold text-ink-950 transition-colors hover:bg-accent md:inline-flex"
+            className="interactive-click hidden rounded-full bg-white px-4 py-2 text-sm font-semibold text-ink-950 transition-colors hover:bg-accent md:inline-flex"
           >
             Mari Bicara
           </a>
@@ -76,7 +76,7 @@ export default function Navbar() {
             onClick={() => setOpen((value) => !value)}
             aria-expanded={open}
             aria-label={open ? 'Tutup menu' : 'Buka menu'}
-            className="grid h-10 w-10 place-items-center rounded-xl border border-line text-zinc-300 transition-colors hover:text-white md:hidden"
+            className="interactive-click grid h-10 w-10 place-items-center rounded-xl border border-line text-zinc-300 transition-colors hover:text-white md:hidden"
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -91,7 +91,7 @@ export default function Navbar() {
                 key={link.id}
                 href={`#${link.id}`}
                 onClick={() => setOpen(false)}
-                className={`rounded-lg px-2 py-3 text-base transition-colors ${
+                className={`interactive-click rounded-lg px-2 py-3 text-base transition-colors ${
                   active === link.id
                     ? 'text-white'
                     : 'text-zinc-400 hover:text-white'
@@ -103,7 +103,7 @@ export default function Navbar() {
             <a
               href="#kontak"
               onClick={() => setOpen(false)}
-              className="mt-3 rounded-xl bg-white px-4 py-3 text-center text-sm font-semibold text-ink-950"
+              className="interactive-click mt-3 rounded-xl bg-white px-4 py-3 text-center text-sm font-semibold text-ink-950"
             >
               Mari Bicara
             </a>

@@ -18,10 +18,6 @@ export default function App() {
         aria-hidden
         className="pointer-events-none fixed inset-0 -z-10 bg-grid opacity-60"
       />
-      <div
-        aria-hidden
-        className="pointer-events-none fixed inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,rgba(74,222,128,0.10),transparent_55%)]"
-      />
 
       <Navbar />
 

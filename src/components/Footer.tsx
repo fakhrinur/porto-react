@@ -22,7 +22,7 @@ export default function Footer() {
               target="_blank"
               rel="noreferrer"
               aria-label={social.label}
-              className="grid h-9 w-9 place-items-center rounded-lg border border-line text-zinc-400 transition-colors hover:border-accent/40 hover:text-white"
+              className="interactive-click grid h-9 w-9 place-items-center rounded-lg border border-line text-zinc-400 transition-colors hover:border-accent/40 hover:text-white"
             >
               <social.icon className="h-4 w-4" />
             </a>
@@ -30,7 +30,7 @@ export default function Footer() {
           <a
             href="#beranda"
             aria-label="Kembali ke atas"
-            className="ml-1 grid h-9 w-9 place-items-center rounded-lg bg-white text-ink-950 transition-colors hover:bg-accent"
+            className="interactive-click ml-1 grid h-9 w-9 place-items-center rounded-lg bg-white text-ink-950 transition-colors hover:bg-accent"
           >
             <ArrowUp className="h-4 w-4" />
           </a>

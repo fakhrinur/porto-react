@@ -54,7 +54,7 @@ export default function Contact() {
             </p>
             <a
               href={`mailto:${profile.email}`}
-              className="mt-4 inline-flex items-center gap-3 text-xl font-semibold text-white transition-colors hover:text-accent sm:text-2xl"
+              className="interactive-click mt-4 inline-flex items-center gap-3 text-xl font-semibold text-white transition-colors hover:text-accent sm:text-2xl"
             >
               <Mail className="h-5 w-5 shrink-0 text-accent" />
               <span className="break-all">{profile.email}</span>
@@ -82,7 +82,7 @@ export default function Contact() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label={social.label}
-                  className="grid h-10 w-10 place-items-center rounded-xl border border-line text-zinc-400 transition-colors hover:border-accent/40 hover:text-white"
+                  className="interactive-click grid h-10 w-10 place-items-center rounded-xl border border-line text-zinc-400 transition-colors hover:border-accent/40 hover:text-white"
                 >
                   <social.icon className="h-4 w-4" />
                 </a>
@@ -136,7 +136,7 @@ export default function Contact() {
 
             <button
               type="submit"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-ink-950 transition-colors hover:bg-accent"
+              className="interactive-click inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-ink-950 transition-colors hover:bg-accent"
             >
               Kirim Pesan
               <Send className="h-4 w-4" />

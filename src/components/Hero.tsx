@@ -20,7 +20,7 @@ export default function Hero() {
             <h1 className="mt-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-6xl">
               {firstName} {secondName}
               <br />
-              <span className="text-gradient">{rest.join(' ')}</span>
+              <span className="text-solid-accent">{rest.join(' ')}</span>
             </h1>
 
             <p className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-medium text-zinc-400">
@@ -40,14 +40,14 @@ export default function Hero() {
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
                 href="#proyek"
-                className="group inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-ink-950 transition-colors hover:bg-accent"
+                className="interactive-click group inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-ink-950 transition-colors hover:bg-accent"
               >
                 Lihat Proyek
                 <ArrowDownRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
               </a>
               <a
                 href="#kontak"
-                className="inline-flex items-center gap-2 rounded-full border border-line px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-accent/50 hover:bg-white/5"
+                className="interactive-click inline-flex items-center gap-2 rounded-full border border-line px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-accent/50 hover:bg-white/5"
               >
                 Hubungi Saya
               </a>
@@ -87,11 +87,11 @@ export default function Hero() {
           <div data-reveal className="relative mx-auto w-full max-w-sm lg:max-w-md">
             <div
               aria-hidden
-              className="absolute -inset-8 -z-10 rounded-[3rem] bg-gradient-to-tr from-accent/20 via-transparent to-accent-2/20 blur-3xl"
+              className="absolute -inset-8 -z-10 rounded-[3rem] bg-ink-800/40 blur-3xl"
             />
 
             <div className="relative overflow-hidden rounded-[2rem] border border-line bg-ink-900/80 p-2 backdrop-blur">
-              <div className="relative overflow-hidden rounded-[1.6rem] bg-gradient-to-b from-ink-800 to-ink-950">
+              <div className="relative overflow-hidden rounded-[1.6rem] bg-ink-900">
                 <div
                   aria-hidden
                   className="absolute inset-0 bg-grid opacity-40"
