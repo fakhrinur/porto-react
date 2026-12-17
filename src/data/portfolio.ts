@@ -35,13 +35,17 @@ export type SkillGroup = {
   items: string[]
 }
 
+export type ProjectRepo = {
+  label: string
+  url: string
+}
+
 export type Project = {
   title: string
   year: string
   description: string
   tags: string[]
-  demo: string
-  repo: string
+  repos: ProjectRepo[]
   googleDrive?: string
 }
 
@@ -132,8 +136,9 @@ export const projects: Project[] = [
     description:
       'Dashboard dengan visualisasi data interaktif menggunakan Recharts, menampilkan statistik dan tren untuk membantu pengambilan keputusan.',
     tags: ['React', 'TypeScript', 'Tailwind CSS', 'Recharts', 'Microsoft SQL', 'EXPRESS'],
-    demo: 'https://github.com/fakhrinur/Project-magang',
-    repo: 'https://github.com/fakhrinur/Project-magang',
+    repos: [
+      { label: 'Repo', url: 'https://github.com/fakhrinur/Project-magang' },
+    ],
     googleDrive: 'https://drive.google.com/drive/folders/1qmCTRzhEWSgVHDjIxL8wV8lCZEWIaGBw?usp=drive_link',
   },
   {
@@ -142,8 +147,7 @@ export const projects: Project[] = [
     description:
       'Website dashboard untuk rumah sakit dengan 3 role yang berbeda setiap dashboardnya dan dengan fitur manajemen pasien, jadwal dokter, dan laporan kesehatan. Menggunakan React, Vite.',
     tags: ['React', 'Vite', 'Postgre'],
-    demo: 'https://example.com',
-    repo: 'https://github.com/fakhrinur/project-rs',
+    repos: [{ label: 'Repo', url: 'https://github.com/fakhrinur/project-rs' }],
     googleDrive: 'https://drive.google.com/drive/folders/16ioVEaaq6PukV9oap0G7KP3vYL0GpgIu?usp=drive_link',
   },
   {
@@ -152,8 +156,10 @@ export const projects: Project[] = [
     description:
       'Platform e-commerce dan topup game dengan fitur wallet atomik, integrasi webhook Midtrans (fail-closed, constant-time signature), manajemen order publik aman, serta panel admin dan buyer.',
     tags: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express', 'Prisma', 'PostgreSQL'],
-    demo: 'https://github.com/fakhrinur',
-    repo: 'https://github.com/fakhrinur',
+    repos: [
+      { label: 'Buyer', url: 'https://github.com/fakhrinur/buyer-UIUX' },
+      { label: 'Admin', url: 'https://github.com/fakhrinur/admin-JB' },
+    ],
     googleDrive: 'https://drive.google.com/drive/folders/16duZbNVfFdLgnmTHBTb9CN_iK-sxW862?usp=sharing',
   },
 ]

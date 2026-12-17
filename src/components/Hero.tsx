@@ -98,7 +98,7 @@ export default function Hero() {
                 />
 
                 <img
-                  src="/foto-fakhri.png"
+                  src="/foto-fakhri.webp"
                   alt="Fakhri Nur Majid"
                   className="aspect-[4/5] w-full object-cover"
                 />

@@ -5,7 +5,7 @@ import { profile } from '../data/portfolio'
 import Section from './Section'
 
 const inputClass =
-  'w-full rounded-xl border border-line bg-ink-950/60 px-4 py-3 text-sm text-white placeholder:text-zinc-600 outline-none transition-colors focus:border-accent/60 focus:ring-2 focus:ring-accent/15'
+  'w-full rounded-xl border border-line bg-ink-950/60 px-4 py-3 text-sm text-white placeholder:text-zinc-400 outline-none transition-colors focus:border-accent/60 focus:ring-2 focus:ring-accent/15'
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', message: '' })
@@ -141,7 +141,7 @@ export default function Contact() {
               Kirim Pesan
               <Send className="h-4 w-4" />
             </button>
-            <p className="text-center text-[11px] text-zinc-600">
+            <p className="text-center text-[11px] text-zinc-400">
               Tombol ini akan membuka aplikasi email kamu.
             </p>
           </form>

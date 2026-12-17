@@ -1,7 +1,7 @@
 # Portofolio — Fakhri Nur Majid
 
 Website portofolio pribadi yang dibangun dengan **React 19 + TypeScript + Vite + Tailwind CSS v4**.
-Desain gelap minimalis: hero dengan monogram, statistik, area fokus, keahlian, proyek, pengalaman, dan form kontak.
+Desain gelap minimalis mengikuti arah di `DESIGN.md` (palet Lumen, IBM Plex Sans + JetBrains Mono, tanpa gradasi warna, motion klik dan scroll).
 
 ## Menjalankan
 
@@ -24,35 +24,26 @@ npm run lint     # oxlint
 
 ```
 src/
-├─ components/     # Navbar, Hero, About, Skills, Projects, Experience, Contact, Footer
+├─ components/     # Navbar, Hero, About, Skills, Projects, Certificates, Experience, Contact, Footer
 ├─ data/
 │  └─ portfolio.ts # SEMUA konten: nama, bio, skill, proyek, pengalaman, kontak
 ├─ hooks/          # useReveal (animasi scroll), useActiveSection (menu aktif)
 ├─ App.tsx
-└─ index.css       # tema Tailwind, warna, animasi reveal
+└─ index.css       # tema Tailwind, token warna, animasi reveal
+design-system/lumen/MASTER.md  # sumber arah desain
+DESIGN.md                      # ringkasan arah desain
 ```
 
-## Yang perlu diganti
+## Konten
 
 Semua konten ada di `src/data/portfolio.ts`:
 
-- `profile.email` → email asli kamu (saat ini placeholder `halo@fakhrinurmajid.dev`)
-- `profile.socials` → URL GitHub dan LinkedIn asli
-- `profile.about` → cerita singkat tentang kamu
-- `stats`, `focusAreas`, `skillGroups`, `projects`, `experiences` → sesuaikan dengan pengalaman nyata
+- `profile` → nama, email, lokasi, sosial (GitHub, LinkedIn, Email)
+- `stats`, `focusAreas`, `skillGroups` → ringkasan dan keahlian
+- `projects` → daftar proyek, tiap proyek punya `repos` (satu atau lebih link GitHub) dan `googleDrive` opsional
+- `experiences` → pengalaman kerja
 
-Foto profil: di `src/components/Hero.tsx` ada blok monogram `FN`.
-Ganti dengan foto kamu:
-
-```tsx
-<img
-  src="/foto.jpg"
-  alt="Fakhri Nur Majid"
-  className="h-full w-full object-cover"
-/>
-```
-
-Taruh foto di folder `public/`.
+Foto profil ada di `public/foto-fakhri.webp` (WebP, lebar 900 px) dan dipakai di `src/components/Hero.tsx`.
 
 ## Deploy
 
@@ -61,8 +52,6 @@ Paling mudah lewat [Vercel](https://vercel.com) atau [Netlify](https://netlify.c
 1. Push repo ini ke GitHub.
 2. Import repo di Vercel/Netlify.
 3. Framework preset: **Vite** · Build command: `npm run build` · Output: `dist`.
-
-Bisa juga GitHub Pages dengan menambahkan `base: '/nama-repo/'` di `vite.config.ts`.
 
 ## Lisensi
 

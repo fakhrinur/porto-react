@@ -34,24 +34,18 @@ export default function Projects() {
                     <GoogleDriveIcon className="h-4 w-4" />
                   </a>
                 )}
-                <a
-                  href={project.repo}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={`Repositori ${project.title}`}
-                  className="interactive-click grid h-9 w-9 place-items-center rounded-lg text-zinc-400 transition-colors hover:bg-white/5 hover:text-white"
-                >
-                  <GitHubIcon className="h-4 w-4" />
-                </a>
-                <a
-                  href={project.demo}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={`Demo ${project.title}`}
-                  className="interactive-click grid h-9 w-9 place-items-center rounded-lg text-zinc-400 transition-colors hover:bg-white/5 hover:text-white"
-                >
-                  <ArrowUpRight className="h-4 w-4" />
-                </a>
+                {project.repos.map((repo) => (
+                  <a
+                    key={repo.url}
+                    href={repo.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`Repositori ${repo.label} ${project.title}`}
+                    className="interactive-click grid h-9 w-9 place-items-center rounded-lg text-zinc-400 transition-colors hover:bg-white/5 hover:text-white"
+                  >
+                    <GitHubIcon className="h-4 w-4" />
+                  </a>
+                ))}
               </div>
             </div>
 
@@ -86,18 +80,19 @@ export default function Projects() {
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
               )}
-              {project.repo && (
+              {project.repos.map((repo) => (
                 <a
-                  href={project.repo}
+                  key={repo.url}
+                  href={repo.url}
                   target="_blank"
                   rel="noreferrer"
                   className="interactive-click inline-flex items-center gap-1.5 text-sm font-medium text-zinc-400 hover:text-white"
                 >
                   <GitHubIcon className="h-4 w-4" />
-                  GitHub Repo
+                  GitHub {repo.label}
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
-              )}
+              ))}
             </div>
           </article>
         ))}
